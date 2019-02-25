@@ -1,5 +1,3 @@
-Deployment
-===
 Deployment needs to be done for the **frontend** and **backend** separately and in this order. Deploying is a privileged operation so be careful.
 
 ### Environment Variables
