@@ -62,3 +62,19 @@ We can verify it's working by visiting this URL in the browser.
 Congrats! Now you're ready to poke around and make your contribution.
 
 *Happy coding!*
+
+## Note
+To start developing the project (every time), we must ensure:
+- The frontend build watching processing is alive. If not, run
+```
+npm run watch -C frontend
+```
+- The parrot virtual environment is activated. If not, run
+```
+source penv/bin/activate
+```
+- The Django development server process  is alive. If not, run
+```
+python manage.py runserver
+```
+Note this command must be run in a terminal which the parrot virtual environment is activated.
