@@ -1,12 +1,15 @@
 ## Patch
 ### Code Review
-- Don't push your changes directly onto master.
-- Create a pull request.
-- Wait for feedback from another developer.
-- We don't use merge commits. Squash your commits and add meaningful
-descriptions. Read more at
+#### Step 1: Make a fork
+The fork button is located on the top right of this page. Proposed changes should be pushed on your forked repository.
+#### Step 2: Create a Pull Request
+We use GitHub's pull requests to do code review. Make sure your changes are ready for a review before publishing them. Add a meaningful description as the body of the pull request, and request a review from a member in the core development team.
+#### Step 3: Incorporate Feedback
+If some changes are necessary, update the branch on your fork, and provide a description for the update. Then push the new changes. If the PR is approved by a reviewer, then it's ready to merge!
+#### Step 4: Merge the pull request 
+- We don't use merge commits. Squash your commits and add meaningful descriptions. Read more at
 [Write meaningful commit messages](https://github.com/progteam/parrot/wiki/Contributing-Guide#write-meaningful-commit-messages).
-- Reference the pull request and related issues.
+- In your commit messages, reference the pull request and related issues.
 ```
 PR: #2
 Resolve: #3, #4, #5
@@ -15,15 +18,8 @@ Resolve: #3, #4, #5
 is a keyword. Read more at
 [closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/).
 
-*Be friendly and patient. Be daring and humble.* 
-
-We use the Facebook
-[Open Source Code of Conduct](https://code.fb.com/codeofconduct/)
-as a reference. We aim to create a safe environment for the developers to code
-and grow.
-
 ### Write meaningful commit messages
-- Separate subject from body with a blank line
+- Separate subject from the body with a blank line
 - Limit the subject line to 50 characters
 - Capitalize the subject line
 - Do not end the subject line with a period
@@ -42,4 +38,8 @@ quality documentation. Here is a fun article to read:
 ## Coding Style
 Here are some references:
 - [Javascript](https://github.com/airbnb/javascript)
+  - [Airbnb](https://github.com/airbnb/javascript/tree/master/react)
 - [Python](https://www.python.org/dev/peps/pep-0008/)
+
+There should not be any lint errors reported by the CI.
+
