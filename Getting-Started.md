@@ -50,6 +50,12 @@ npm run watch -C frontend
 This command will let webpack watch files and recompile whenever they change.
 We should keep the watching process alive during the development.
 
+## Load fixtures
+Before we start our Django server, we need to load the fixtures or the local database will be empty and there's nothing to render.
+```
+./scripts/load_fixtures.sh
+```
+
 ## Spin-up Django
 ```
 python manage.py runserver
